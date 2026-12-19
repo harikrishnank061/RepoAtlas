@@ -2,11 +2,13 @@
 
 **Understand the code behind the answer.** A full-stack, source-grounded codebase intelligence product with repository ingestion, retrieval-augmented answers, exact citations, source exploration, dependency maps, and reproducible evaluation.
 
+**[Try the live sample demo](https://repoatlas-tau.vercel.app)** · [View UAT results](artifacts/uat-results.json)
+
 ![RepoAtlas desktop workspace](artifacts/desktop.png)
 
 ## Live demonstration
 
-The Vercel deployment is a **public sample demo**: it loads the bundled Atlas Shop codebase and supports questions, citations, source browsing, dependency mapping, and the evaluation view. The serverless filesystem is temporary, so investigation history can reset between instances or deployments. Public uploads, GitHub imports, and deletion are disabled there. Run locally for the complete import workflow and persistent SQLite snapshots. Live model generation requires your own API key in a local installation; the public demo is deliberately evidence-only.
+The [Vercel deployment](https://repoatlas-tau.vercel.app) is a **public sample demo**: it loads the bundled Atlas Shop codebase and supports questions, citations, source browsing, dependency mapping, and the evaluation view. The serverless filesystem is temporary, so investigation history can reset between instances or deployments. Public uploads, GitHub imports, and deletion are disabled there. Run locally for the complete import workflow and persistent SQLite snapshots. Live model generation requires your own API key in a local installation; the public demo is deliberately evidence-only.
 
 ## Start in Windows
 
@@ -25,7 +27,6 @@ The launcher creates an isolated Python environment and installs dependencies. P
 ```text
 RepoAtlas/
 ├── app/                  FastAPI routes, indexing, retrieval, persistence, model adapter
-├── api/index.py          Vercel ASGI entrypoint
 ├── static/               Responsive browser interface
 ├── demo/                 Fictional Atlas Shop repository
 ├── tests/                Isolated API, ingestion, retrieval, provider, regression tests
@@ -34,7 +35,7 @@ RepoAtlas/
 ├── .github/workflows/     CI checks
 ├── Dockerfile             Container image
 ├── compose.yaml           Local container orchestration
-├── vercel.json            Public sample demo routing
+├── pyproject.toml         Python runtime dependencies and tool configuration
 └── README.md              Setup, architecture, validation, and limits
 ```
 
@@ -161,3 +162,4 @@ The container runs as an unprivileged user. Compose binds only to loopback and p
 Use a three-minute walkthrough: import the demo → investigate a payment failure → open source citations → explore the order module's dependencies → show evaluation limitations. Then import this project itself or another small public repository to demonstrate ingestion beyond the sample.
 
 Discuss the design choices: immutable snapshots for stable citations, transaction-safe publication, truthful offline fallback, heuristic versus learned reranking, and why an expected-file smoke test is not enough to establish answer quality. Report measured results rather than claiming universal accuracy.
+

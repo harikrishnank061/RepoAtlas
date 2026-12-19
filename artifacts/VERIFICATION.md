@@ -17,6 +17,10 @@ Completed locally on 2026-12-19.
 | TLS | Uses OS-trusted CA certificates with certificate verification enabled; resolved local Windows CA-store compatibility |
 | Docker | Image built; Python 3.12 container imported bundled demo and returned expected cache source |
 | Local app | Served on loopback at `http://127.0.0.1:8010` during handover |
+| GitHub Actions | Public repository workflow completed successfully on the initial push |
+| Vercel production | Native FastAPI deployment returned HTTP 200 for the UI, static JavaScript, health, and repository APIs |
+| Live demo API | Bundled repository loaded; cited question returned the expected pricing source; public GitHub import was rejected as intended |
+| Live browser | Microsoft Edge loaded the public sample repository, submitted a question, and rendered evidence and citations |
 
 ## What these checks do not prove
 
