@@ -1,3 +1,15 @@
+[project]
+name = "repoatlas"
+version = "1.0.0"
+description = "Source-grounded codebase intelligence"
+requires-python = ">=3.10,<3.16"
+dependencies = [
+  "fastapi>=0.112.4,<1",
+  "uvicorn>=0.34.2,<1",
+  "httpx>=0.27,<1",
+  "python-dotenv>=1.0,<2",
+]
+
 [tool.pytest.ini_options]
 testpaths = ["tests"]
 filterwarnings = [
