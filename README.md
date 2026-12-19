@@ -162,4 +162,3 @@ The container runs as an unprivileged user. Compose binds only to loopback and p
 Use a three-minute walkthrough: import the demo → investigate a payment failure → open source citations → explore the order module's dependencies → show evaluation limitations. Then import this project itself or another small public repository to demonstrate ingestion beyond the sample.
 
 Discuss the design choices: immutable snapshots for stable citations, transaction-safe publication, truthful offline fallback, heuristic versus learned reranking, and why an expected-file smoke test is not enough to establish answer quality. Report measured results rather than claiming universal accuracy.
-
