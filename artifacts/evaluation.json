@@ -1,0 +1,144 @@
+{
+  "status": "complete",
+  "generated_at": "2026-12-19T06:58:07.722490+00:00",
+  "scope": "Small, developer-authored smoke benchmark on Atlas Shop. Measures expected-file retrieval, not answer correctness or generalization. No held-out corpus or model-judged scoring. Dense embeddings and live generation are not evaluated here.",
+  "mode": "BM25 + symbol reranking (offline)",
+  "questions": 12,
+  "chunks": 15,
+  "hit_rate_at_5": 1.0,
+  "mrr": 0.9166666666666666,
+  "results": [
+    {
+      "question": "What happens to inventory when a payment is declined?",
+      "expected": "shop/orders.py",
+      "rank": 2,
+      "retrieved": [
+        "shop/payments.py",
+        "shop/orders.py",
+        "shop/orders.py",
+        "shop/payments.py",
+        "shop/inventory.py"
+      ]
+    },
+    {
+      "question": "How does calculate_total apply discounts and delivery charges?",
+      "expected": "shop/pricing.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/pricing.py",
+        "shop/orders.py",
+        "shop/orders.py",
+        "README.md"
+      ]
+    },
+    {
+      "question": "How does the TTL cache expire entries?",
+      "expected": "shop/cache.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/cache.py",
+        "README.md",
+        "shop/cache.py"
+      ]
+    },
+    {
+      "question": "Where is insufficient inventory rejected?",
+      "expected": "shop/inventory.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/inventory.py",
+        "shop/inventory.py",
+        "shop/orders.py",
+        "shop/orders.py",
+        "shop/api.py"
+      ]
+    },
+    {
+      "question": "How does the payment gateway avoid repeated charges?",
+      "expected": "shop/payments.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/payments.py",
+        "shop/orders.py",
+        "shop/api.py",
+        "shop/api.py",
+        "README.md"
+      ]
+    },
+    {
+      "question": "Where is the service constructed with initial stock?",
+      "expected": "shop/api.py",
+      "rank": 2,
+      "retrieved": [
+        "shop/orders.py",
+        "shop/api.py",
+        "shop/inventory.py",
+        "shop/api.py",
+        "README.md"
+      ]
+    },
+    {
+      "question": "What is the maximum discount percent?",
+      "expected": "shop/pricing.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/pricing.py",
+        "shop/orders.py"
+      ]
+    },
+    {
+      "question": "How is inventory restored after failure?",
+      "expected": "shop/inventory.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/inventory.py",
+        "shop/inventory.py",
+        "shop/orders.py",
+        "shop/orders.py",
+        "shop/api.py"
+      ]
+    },
+    {
+      "question": "What does checkout do for a completed order ID?",
+      "expected": "shop/orders.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/orders.py",
+        "shop/payments.py",
+        "shop/inventory.py",
+        "README.md",
+        "shop/inventory.py"
+      ]
+    },
+    {
+      "question": "Where are cache entries assigned an expiration time?",
+      "expected": "shop/cache.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/cache.py",
+        "shop/cache.py",
+        "README.md"
+      ]
+    },
+    {
+      "question": "What token causes a simulated payment decline?",
+      "expected": "shop/payments.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/payments.py",
+        "shop/payments.py",
+        "shop/orders.py",
+        "shop/payments.py",
+        "shop/orders.py"
+      ]
+    },
+    {
+      "question": "Where is the delivery fee waived?",
+      "expected": "shop/pricing.py",
+      "rank": 1,
+      "retrieved": [
+        "shop/pricing.py"
+      ]
+    }
+  ]
+}

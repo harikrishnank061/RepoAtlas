@@ -1,0 +1,14 @@
+services:
+  repoatlas:
+    build: .
+    ports:
+      - "127.0.0.1:8010:8010"
+    environment:
+      OPENAI_API_KEY: ${OPENAI_API_KEY:-}
+      OPENAI_MODEL: ${OPENAI_MODEL:-gpt-4.1-mini}
+      OPENAI_EMBEDDING_MODEL: ${OPENAI_EMBEDDING_MODEL:-text-embedding-3-small}
+    volumes:
+      - repoatlas-data:/app/data
+    restart: unless-stopped
+volumes:
+  repoatlas-data:

@@ -1,0 +1,17 @@
+.venv/
+__pycache__/
+.pytest_cache/
+.env*
+!.env.example
+data/
+*.pyc
+.coverage
+htmlcov/
+.ruff_cache/
+*.log
+*.db
+*.db-shm
+*.db-wal
+*.sqlite*
+artifacts/coverage.json
+artifacts/uat-server.log

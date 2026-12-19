@@ -1,0 +1,117 @@
+{
+  "generated_at": "2026-12-19T06:58:27.092790+00:00",
+  "browser": "msedge",
+  "mode": "offline; generated-answer UI uses a mocked response",
+  "passed": 27,
+  "failed": 0,
+  "cases": [
+    {
+      "case": "Application loads with truthful offline-mode label",
+      "status": "passed"
+    },
+    {
+      "case": "Empty workspace guides the user to connect a repository",
+      "status": "passed"
+    },
+    {
+      "case": "Demo imports and shows accurate repository statistics",
+      "status": "passed"
+    },
+    {
+      "case": "Repeated demo import does not duplicate the snapshot",
+      "status": "passed"
+    },
+    {
+      "case": "Suggested question and Enter submission return cited evidence",
+      "status": "passed"
+    },
+    {
+      "case": "Citation opens the correct file with highlighted source lines",
+      "status": "passed"
+    },
+    {
+      "case": "Markdown export contains source paths, mode, and snapshot",
+      "status": "passed"
+    },
+    {
+      "case": "Source explorer filters files and handles no matches",
+      "status": "passed"
+    },
+    {
+      "case": "Dependency graph focus and reverse dependencies work",
+      "status": "passed"
+    },
+    {
+      "case": "Evaluation shows measured results and benchmark limitations",
+      "status": "passed"
+    },
+    {
+      "case": "Unsupported question yields an explicit no-evidence response",
+      "status": "passed"
+    },
+    {
+      "case": "Repository selection and investigation history survive reload",
+      "status": "passed"
+    },
+    {
+      "case": "API failure surfaces a useful error and restores controls",
+      "status": "passed"
+    },
+    {
+      "case": "Generated-answer UI and citations render correctly using a mocked response",
+      "status": "passed"
+    },
+    {
+      "case": "Invalid archive is rejected and the import dialog recovers",
+      "status": "passed"
+    },
+    {
+      "case": "Unsupported repository host is rejected in the UI",
+      "status": "passed"
+    },
+    {
+      "case": "ZIP import creates a separate snapshot with isolated history",
+      "status": "passed"
+    },
+    {
+      "case": "Uploaded directory paths are preserved and source HTML is inert",
+      "status": "passed"
+    },
+    {
+      "case": "Repository switching clears stale source and filter state",
+      "status": "passed"
+    },
+    {
+      "case": "Single-file repository has a valid empty dependency graph",
+      "status": "passed"
+    },
+    {
+      "case": "Canceling deletion preserves the repository",
+      "status": "passed"
+    },
+    {
+      "case": "Confirmed deletion removes only the selected snapshot",
+      "status": "passed"
+    },
+    {
+      "case": "All four views fit 320px and 390px mobile widths",
+      "status": "passed"
+    },
+    {
+      "case": "Deleting the last repository clears source content and statistics",
+      "status": "passed"
+    },
+    {
+      "case": "OpenAPI schema and browser security headers are available",
+      "status": "passed"
+    },
+    {
+      "case": "Swagger documentation loads successfully",
+      "status": "passed"
+    },
+    {
+      "case": "No uncaught JavaScript errors across acceptance scenarios",
+      "status": "passed"
+    }
+  ]
+}

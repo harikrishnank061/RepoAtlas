@@ -1,0 +1,20 @@
+name: Verify RepoAtlas
+on: [push, pull_request]
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.12'
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '22'
+      - run: pip install -r requirements-dev.txt -c requirements-lock.txt
+      - run: python -m pytest -q
+      - run: python -m pytest --cov=app --cov-report=term -q
+      - run: python -m ruff check app tests scripts
+      - run: python -m ruff format --check app tests scripts
+      - run: node --check static/app.js
+      - run: python scripts/evaluate.py

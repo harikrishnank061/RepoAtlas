@@ -1,0 +1,1 @@
+"""Atlas Shop demonstration code."""
